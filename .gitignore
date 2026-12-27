@@ -1,0 +1,13 @@
+/build
+.gradle
+/pagerapp.apk
+/pagerapp-source
+/jadx-tool
+/push.py
+.idea/
+.DS_Store
+*.iml
+/local.properties
+.cxx/
+.kotlin/
+/jadx-tool/

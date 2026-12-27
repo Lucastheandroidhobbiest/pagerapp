@@ -1,0 +1,33 @@
+pluginManagement {
+    repositories {
+<<<<<<< HEAD
+        google {
+            content {
+                includeGroupByRegex("com\\.android.*")
+                includeGroupByRegex("com\\.google.*")
+                includeGroupByRegex("androidx.*")
+            }
+        }
+        mavenCentral()
+        gradlePluginPortal()
+=======
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+>>>>>>> cfb31d47a8e85152f20ec20bb00d04b4029cfdd6
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+<<<<<<< HEAD
+
+rootProject.name = "Pagerapp"
+=======
+rootProject.name = "Pager app"
+include ':app'
+>>>>>>> cfb31d47a8e85152f20ec20bb00d04b4029cfdd6
